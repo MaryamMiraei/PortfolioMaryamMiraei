@@ -37,7 +37,7 @@ const Home = () => {
           >
             <Image
               alt="Maryam Miraei"
-              src="/PortfolioMaryamMiraei/avatar.jpg"
+              src="/avatar.jpg"
               fill
               priority
               sizes="(max-width: 640px) 192px, (max-width: 768px) 224px, (max-width: 1280px) 256px, 300px"
@@ -71,7 +71,7 @@ const Home = () => {
           </p>
 
           <a
-            href="/PortfolioMaryamMiraei/Maryam Miraei Resume.pdf"
+            href="/Maryam Miraei Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block"

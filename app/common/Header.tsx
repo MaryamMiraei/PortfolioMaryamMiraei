@@ -81,7 +81,7 @@ const Header = () => {
     <header className="flex justify-between items-center border-b border-border-first dark:border-border-second dark:bg-black bg-white h-[70px] px-6">
       <div>
         <Image
-          src="/PortfolioMaryamMiraei/Glossy-Chrome-M-with-Red-Ribbons.png"
+          src="/Glossy-Chrome-M-with-Red-Ribbons.png"
           alt="logo"
           width={60}
           height={60}

@@ -16,7 +16,7 @@ const Certificate = () => {
         <Card className="overflow-hidden">
           <Image
             alt="Bamdad certificate"
-            src={"/PortfolioMaryamMiraei/front-end certificate - Bamdad.jpg"}
+            src={"/front-end certificate - Bamdad.jpg"}
             width={500}
             height={500}
           />

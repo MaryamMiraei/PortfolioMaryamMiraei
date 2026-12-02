@@ -86,7 +86,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex flex-col">
         <SerwistProvider
-          swUrl="/PortfolioMaryamMiraei/sw.js"
+          swUrl="/sw.js"
           disable={process.env.NODE_ENV === "development"}
         >
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
