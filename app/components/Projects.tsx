@@ -23,7 +23,13 @@ const Projects = () => {
   const projectsItems: IProjectsItems[] = [
     {
       id: crypto.randomUUID(),
-      imgs: ["/QEM1.png", "/QEM2.png", "/QEM3.png", "/QEM4.png", "/QEM5.png"],
+      imgs: [
+        "/PortfolioMaryamMiraei/QEM1.png",
+        "/PortfolioMaryamMiraei/QEM2.png",
+        "/PortfolioMaryamMiraei/QEM3.png",
+        "/PortfolioMaryamMiraei/QEM4.png",
+        "/PortfolioMaryamMiraei/QEM5.png",
+      ],
       title: t("projects.ems.title"),
       description: t("projects.ems.description"),
       technologies: t("projects.ems.technologies", {
@@ -36,7 +42,10 @@ const Projects = () => {
     },
     {
       id: crypto.randomUUID(),
-      imgs: ["/QR2.png", "/QR3.png"],
+      imgs: [
+        "/PortfolioMaryamMiraei/QR2.png",
+        "/PortfolioMaryamMiraei/QR3.png",
+      ],
       title: t("projects.quickResume.title"),
       description: t("projects.quickResume.description"),
       technologies: t("projects.quickResume.technologies", {
@@ -47,7 +56,11 @@ const Projects = () => {
     },
     {
       id: crypto.randomUUID(),
-      imgs: ["/GD (3).png", "/GD (1).png", "/GD (2).png"],
+      imgs: [
+        "/PortfolioMaryamMiraei/GD (3).png",
+        "/PortfolioMaryamMiraei/GD (1).png",
+        "/PortfolioMaryamMiraei/GD (2).png",
+      ],
       title: t(""),
       description: t(""),
       technologies: t("projects.quickResume.technologies", {
