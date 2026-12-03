@@ -72,6 +72,22 @@
         "Tailwind CSS",
         "React Router"
       ]
+    },
+    "groceryDelivery": {
+      "title": "فروشگاه آنلاین مواد غذایی",
+      "description": "یک اپلیکیشن خرید و سفارش آنلاین مواد غذایی که به کاربران امکان مشاهده محصولات، مدیریت سبد خرید، ثبت سفارش و مدیریت آدرس‌های تحویل را می‌دهد. این پروژه شامل فرایند مرحله‌ای تسویه حساب و مدیریت آدرس‌ها با قابلیت‌های مبتنی بر موقعیت مکانی است. این اپلیکیشن با React و TypeScript توسعه داده شده و برای ارتباط با API از Axios، مدیریت وضعیت سرور از TanStack Query، مدیریت وضعیت سراسری از Zustand و مدیریت فرم‌ها از React Hook Form استفاده می‌کند.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Axios",
+        "TanStack Query",
+        "Zustand",
+        "React Hook Form",
+        "Leaflet"
+      ]
     }
   },
 
