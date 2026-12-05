@@ -20,12 +20,12 @@ const contactItems = [
     title: "GitHub",
     link: "https://github.com/MaryamMiraei",
   },
-  {
-    id: 3,
-    icon: <GrLinkedin size={30} />,
-    title: "LinkedIn",
-    link: "/",
-  },
+  // {
+  //   id: 3,
+  //   icon: <GrLinkedin size={30} />,
+  //   title: "LinkedIn",
+  //   link: "/",
+  // },
 ];
 
 const Contact = () => {
@@ -35,7 +35,7 @@ const Contact = () => {
     <div>
       <TitleSection title={t("contact.main-title")} description={t("contact.main-description")} />
       <div className="flex justify-center items-center">
-        <div className="grid grid-cols-2 sm:grid-cols-3 w-80 sm:w-120  gap-4">
+        <div className="grid grid-cols-2  w-80   gap-4">
           {contactItems.map((item) => (
             <a
               href={item.link}

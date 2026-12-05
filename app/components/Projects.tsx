@@ -6,7 +6,8 @@ import { GrGithub } from "react-icons/gr";
 import ImageSlider from "../common/ImageSlider";
 import MotionButton from "../common/MotionButton";
 import { TitleDescription } from "../common/TitleDescription";
-import { useTranslation } from "react-i18next";
+import { Trans, useTranslation } from "react-i18next";
+import i18n from "@/i18n";
 
 const Projects = () => {
   const { t } = useTranslation();
@@ -36,6 +37,17 @@ const Projects = () => {
     },
     {
       id: crypto.randomUUID(),
+      imgs: ["/GD (3).png", "/GD (4).png", "/GD (1).png", "GD (2).png"],
+      title: t("projects.groceryDelivery.title"),
+      description: t("projects.groceryDelivery.description"),
+      technologies: t("projects.groceryDelivery.technologies", {
+        returnObjects: true,
+      }) as string[],
+      liveDemoLink: "https://grocery-delivery.m-miraei94.workers.dev/",
+      gitHubLink: "https://github.com/MaryamMiraei/grocery-delivery",
+    },
+    {
+      id: crypto.randomUUID(),
       imgs: ["/QR2.png", "/QR3.png"],
       title: t("projects.quickResume.title"),
       description: t("projects.quickResume.description"),
@@ -45,24 +57,23 @@ const Projects = () => {
       liveDemoLink: "https://quick-resume.m-miraei94.workers.dev/",
       gitHubLink: "https://github.com/MaryamMiraei/quick-resume",
     },
-    {
-      id: crypto.randomUUID(),
-      imgs: ["/GD (3).png", "/GD (4).png", "/GD (1).png","GD (2).png"],
-      title: t("projects.groceryDelivery.title"),
-      description: t("projects.groceryDelivery.description"),
-      technologies: t("projects.groceryDelivery.technologies", {
-        returnObjects: true,
-      }) as string[],
-      liveDemoLink: "https://grocery-delivery.m-miraei94.workers.dev/",
-      gitHubLink: "https://github.com/MaryamMiraei/grocery-delivery",
-    },
   ];
   return (
     <div>
-      <TitleSection
-        title={t("projects.main-title")}
-        description={t("projects.main-description")}
-      />
+      <TitleSection title={t("projects.main-title")} description={""} />
+      <div
+        className="pb-10 animate-bounce  [animation-duration:3s] "
+        dir={i18n.language === "fa" ? "rtl" : "ltr"}
+      >
+        <p>
+          <Trans
+            i18nKey="projects.main-description"
+            components={{
+              vpn: <span className="font-bold text-red-600 underline" />,
+            }}
+          />
+        </p>
+      </div>
       <div className="grid grid-cols-1 sm:grid-cols-2  lg:grid-cols-3 gap-5 mb-8">
         {projectsItems.map((item) => (
           <Card

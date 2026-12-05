@@ -46,7 +46,7 @@
   },
   "projects": {
     "main-title": "Projects",
-    "main-description": "For a better browsing experience, we recommend viewing these projects with a VPN enabled.",
+    "main-description": "For a better browsing experience, we recommend viewing these projects with a <vpn>VPN</vpn> enabled.",
     "ems": {
       "title": "Employee Management System",
       "description": "A full-stack Employee Management System built with Next.js, TypeScript, and Tailwind CSS. It features role-based access for Admin and Employee users, secure authentication, employee management, attendance tracking, leave management, and payroll functionality, including salary calculations and payslip generation. The backend is powered by Next.js API routes and Cloudflare D1, a serverless SQL database, using direct SQL queries for data management. The project demonstrates practical full-stack development, database integration, and serverless architecture concepts.",
